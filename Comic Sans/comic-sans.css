@@ -1,0 +1,39 @@
+/* Broad CSS override — covers most cases and pseudo elements.
+   The content script will still apply inline !important styles for stubborn cases. */
+
+*,
+*::before,
+*::after,
+html,
+body,
+p,
+span,
+div,
+li,
+a,
+input,
+textarea,
+button,
+select,
+option,
+label,
+strong,
+em,
+h1,h2,h3,h4,h5,h6,
+svg text {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  text-rendering: optimizeLegibility !important;
+}
+
+/* Make sure form controls also use Comic Sans */
+input, textarea, select, button {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+}
+
+/* Fallback for @font-face declarations that try to force a font */
+@font-face {
+  font-family: "Comic Sans Override";
+  src: local("Comic Sans MS");
+}
